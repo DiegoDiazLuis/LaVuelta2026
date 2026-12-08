@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+
+    <nombre>Vera a Calar Alto</nombre>
+    <numero>12</numero>
+    <longitud_geo unidades="km">166.6</longitud_geo>
+    <fecha>2026-09-03</fecha>
+    <tiempo_ganador>PT4H29M53S</tiempo_ganador>
+    <velocidad_media unidades="km/h">37.038</velocidad_media>
+    <desnivel unidades="m">4568</desnivel>
+    <ciudad_salida>Vera</ciudad_salida>
+    <ciudad_llegada>Calar Alto</ciudad_llegada>
+    <tipo>Montaña</tipo>
+
+    <referencias>
+        <referencia>https://www.lavuelta.es/es/etapa-12</referencia>
+        <referencia>https://www.vera.es/turismo</referencia>
+        <referencia>https://www.caha.es/</referencia>
+    </referencias>
+
+    <galeria_fotografias>
+        <fotografia>multimedia/salida_vera.jpg</fotografia>
+        <fotografia>multimedia/subida_velefique.jpg</fotografia>
+        <fotografia>multimedia/meta_calar_alto.jpg</fotografia>
+    </galeria_fotografias>
+
+    <galeria_videos>
+        <video>multimedia/etapa12.mp4</video>
+    </galeria_videos>
+
+    <galeria_sonidos>
+        <sonido>multimedia/podcast_etapa12.mp3</sonido>
+    </galeria_sonidos>
+
+    <coordenadas_salida>
+        <longitud_geo unidades="grados">-1.891780</longitud_geo>
+        <latitud_geo unidades="grados">37.257570</latitud_geo>
+        <altitud_geo unidades="m">117</altitud_geo>
+    </coordenadas_salida>
+
+    <coordenadas_llegada>
+        <longitud_geo unidades="grados">-2.546710</longitud_geo>
+        <latitud_geo unidades="grados">37.221990</latitud_geo>
+        <altitud_geo unidades="m">2151</altitud_geo>
+    </coordenadas_llegada>
+
+    <hitos>
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-1.913840</longitud_geo>
+            <latitud_geo unidades="grados">37.261670</latitud_geo>
+            <altitud_geo unidades="m">138</altitud_geo>
+            <distancia unidades="km">2.07</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-1.929970</longitud_geo>
+            <latitud_geo unidades="grados">37.283160</latitud_geo>
+            <altitud_geo unidades="m">160</altitud_geo>
+            <distancia unidades="km">5.14</distancia>
+        </punto_anonimo>
+
+        <puerto>
+            <nombre_hito>Alto del Cabecico</nombre_hito>
+            <categoria>3ª categoría</categoria>
+            <longitud_geo unidades="grados">-2.033360</longitud_geo>
+            <latitud_geo unidades="grados">37.289380</latitud_geo>
+            <altitud_geo unidades="m">469</altitud_geo>
+            <distancia unidades="km">16.0</distancia>
+        </puerto>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.055420</longitud_geo>
+            <latitud_geo unidades="grados">37.321380</latitud_geo>
+            <altitud_geo unidades="m">384</altitud_geo>
+            <distancia unidades="km">20.78</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.038300</longitud_geo>
+            <latitud_geo unidades="grados">37.342260</latitud_geo>
+            <altitud_geo unidades="m">252</altitud_geo>
+            <distancia unidades="km">24.22</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.058910</longitud_geo>
+            <latitud_geo unidades="grados">37.354180</latitud_geo>
+            <altitud_geo unidades="m">261</altitud_geo>
+            <distancia unidades="km">26.84</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.090140</longitud_geo>
+            <latitud_geo unidades="grados">37.351160</latitud_geo>
+            <altitud_geo unidades="m">310</altitud_geo>
+            <distancia unidades="km">29.88</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.138760</longitud_geo>
+            <latitud_geo unidades="grados">37.381220</latitud_geo>
+            <altitud_geo unidades="m">406</altitud_geo>
+            <distancia unidades="km">35.78</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.145980</longitud_geo>
+            <latitud_geo unidades="grados">37.367500</latitud_geo>
+            <altitud_geo unidades="m">366</altitud_geo>
+            <distancia unidades="km">38.02</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.134630</longitud_geo>
+            <latitud_geo unidades="grados">37.348780</latitud_geo>
+            <altitud_geo unidades="m">338</altitud_geo>
+            <distancia unidades="km">40.64</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.169440</longitud_geo>
+            <latitud_geo unidades="grados">37.345310</latitud_geo>
+            <altitud_geo unidades="m">362</altitud_geo>
+            <distancia unidades="km">44.20</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.160620</longitud_geo>
+            <latitud_geo unidades="grados">37.328350</latitud_geo>
+            <altitud_geo unidades="m">468</altitud_geo>
+            <distancia unidades="km">46.89</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.186300</longitud_geo>
+            <latitud_geo unidades="grados">37.303390</latitud_geo>
+            <altitud_geo unidades="m">466</altitud_geo>
+            <distancia unidades="km">51.39</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.187330</longitud_geo>
+            <latitud_geo unidades="grados">37.273370</latitud_geo>
+            <altitud_geo unidades="m">552</altitud_geo>
+            <distancia unidades="km">55.24</distancia>
+        </punto_anonimo>
+
+        <puerto>
+            <nombre_hito>Alto de Cóbdar</nombre_hito>
+            <categoria>3ª categoría</categoria>
+            <longitud_geo unidades="grados">-2.201580</longitud_geo>
+            <latitud_geo unidades="grados">37.268610</latitud_geo>
+            <altitud_geo unidades="m">666</altitud_geo>
+            <distancia unidades="km">57.5</distancia>
+        </puerto>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.209620</longitud_geo>
+            <latitud_geo unidades="grados">37.253740</latitud_geo>
+            <altitud_geo unidades="m">637</altitud_geo>
+            <distancia unidades="km">59.79</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.230360</longitud_geo>
+            <latitud_geo unidades="grados">37.251440</latitud_geo>
+            <altitud_geo unidades="m">691</altitud_geo>
+            <distancia unidades="km">61.84</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.280250</longitud_geo>
+            <latitud_geo unidades="grados">37.288820</latitud_geo>
+            <altitud_geo unidades="m">894</altitud_geo>
+            <distancia unidades="km">71.92</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.291060</longitud_geo>
+            <latitud_geo unidades="grados">37.284650</latitud_geo>
+            <altitud_geo unidades="m">982</altitud_geo>
+            <distancia unidades="km">73.43</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.303970</longitud_geo>
+            <latitud_geo unidades="grados">37.264300</latitud_geo>
+            <altitud_geo unidades="m">1165</altitud_geo>
+            <distancia unidades="km">76.79</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.297710</longitud_geo>
+            <latitud_geo unidades="grados">37.216950</latitud_geo>
+            <altitud_geo unidades="m">1144</altitud_geo>
+            <distancia unidades="km">84.46</distancia>
+        </punto_anonimo>
+
+        <puerto>
+            <nombre_hito>Collado García</nombre_hito>
+            <categoria>2ª categoría</categoria>
+            <longitud_geo unidades="grados">-2.284670</longitud_geo>
+            <latitud_geo unidades="grados">37.210720</latitud_geo>
+            <altitud_geo unidades="m">1239</altitud_geo>
+            <distancia unidades="km">86.4</distancia>
+        </puerto>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.291730</longitud_geo>
+            <latitud_geo unidades="grados">37.196030</latitud_geo>
+            <altitud_geo unidades="m">1117</altitud_geo>
+            <distancia unidades="km">88.57</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.278610</longitud_geo>
+            <latitud_geo unidades="grados">37.178190</latitud_geo>
+            <altitud_geo unidades="m">943</altitud_geo>
+            <distancia unidades="km">91.22</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.335430</longitud_geo>
+            <latitud_geo unidades="grados">37.144780</latitud_geo>
+            <altitud_geo unidades="m">617</altitud_geo>
+            <distancia unidades="km">97.84</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.384840</longitud_geo>
+            <latitud_geo unidades="grados">37.071330</latitud_geo>
+            <altitud_geo unidades="m">464</altitud_geo>
+            <distancia unidades="km">107.21</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.425810</longitud_geo>
+            <latitud_geo unidades="grados">37.139550</latitud_geo>
+            <altitud_geo unidades="m">683</altitud_geo>
+            <distancia unidades="km">116.15</distancia>
+        </punto_anonimo>
+
+        <sprint>
+            <nombre_hito>Velefique</nombre_hito>
+            <tipo_sprint>Intermedio</tipo_sprint>
+            <longitud_geo unidades="grados">-2.404620</longitud_geo>
+            <latitud_geo unidades="grados">37.193930</latitud_geo>
+            <altitud_geo unidades="m">951</altitud_geo>
+            <distancia unidades="km">123.7</distancia>
+        </sprint>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.418360</longitud_geo>
+            <latitud_geo unidades="grados">37.214460</latitud_geo>
+            <altitud_geo unidades="m">1561</altitud_geo>
+            <distancia unidades="km">131.63</distancia>
+        </punto_anonimo>
+
+        <puerto>
+            <nombre_hito>Alto de Velefique</nombre_hito>
+            <categoria>1ª categoría bonificado</categoria>
+            <longitud_geo unidades="grados">-2.411800</longitud_geo>
+            <latitud_geo unidades="grados">37.226300</latitud_geo>
+            <altitud_geo unidades="m">1791</altitud_geo>
+            <distancia unidades="km">135.4</distancia>
+        </puerto>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.447450</longitud_geo>
+            <latitud_geo unidades="grados">37.266600</latitud_geo>
+            <altitud_geo unidades="m">1282</altitud_geo>
+            <distancia unidades="km">147.30</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.457690</longitud_geo>
+            <latitud_geo unidades="grados">37.259010</latitud_geo>
+            <altitud_geo unidades="m">1193</altitud_geo>
+            <distancia unidades="km">149.26</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.495480</longitud_geo>
+            <latitud_geo unidades="grados">37.269160</latitud_geo>
+            <altitud_geo unidades="m">1687</altitud_geo>
+            <distancia unidades="km">154.75</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.510830</longitud_geo>
+            <latitud_geo unidades="grados">37.259990</latitud_geo>
+            <altitud_geo unidades="m">1822</altitud_geo>
+            <distancia unidades="km">156.91</distancia>
+        </punto_anonimo>
+
+        <punto_anonimo>
+            <longitud_geo unidades="grados">-2.516780</longitud_geo>
+            <latitud_geo unidades="grados">37.213320</latitud_geo>
+            <altitud_geo unidades="m">1973</altitud_geo>
+            <distancia unidades="km">163.34</distancia>
+        </punto_anonimo>
+
+        <puerto>
+            <nombre_hito>Calar Alto</nombre_hito>
+            <categoria>1ª categoría</categoria>
+            <longitud_geo unidades="grados">-2.546710</longitud_geo>
+            <latitud_geo unidades="grados">37.221990</latitud_geo>
+            <altitud_geo unidades="m">2151</altitud_geo>
+            <distancia unidades="km">166.6</distancia>
+        </puerto>
+    </hitos>
+
+    <clasificacion_etapa>
+        <ciclista>
+            <posicion>1</posicion>
+            <nombre>Jakob Omrzel</nombre>
+            <tiempo>PT4H29M53S</tiempo>
+        </ciclista>
+
+        <ciclista>
+            <posicion>2</posicion>
+            <nombre>Urko Berrade</nombre>
+            <tiempo>PT4H31M49S</tiempo>
+            <diferencia>PT1M56S</diferencia>
+        </ciclista>
+
+        <ciclista>
+            <posicion>3</posicion>
+            <nombre>Santiago Buitrago</nombre>
+            <tiempo>PT4H32M06S</tiempo>
+            <diferencia>PT2M13S</diferencia>
+        </ciclista>
+    </clasificacion_etapa>
+
+    <clasificacion_general>
+        <ciclista>
+            <posicion>1</posicion>
+            <nombre>Enric Mas</nombre>
+            <tiempo>PT40H31M51S</tiempo>
+        </ciclista>
+
+        <ciclista>
+            <posicion>2</posicion>
+            <nombre>Primoz Roglic</nombre>
+            <tiempo>PT40H33M36S</tiempo>
+            <diferencia>PT1M45S</diferencia>
+        </ciclista>
+
+        <ciclista>
+            <posicion>3</posicion>
+            <nombre>Felix Gall</nombre>
+            <tiempo>PT40H33M57S</tiempo>
+            <diferencia>PT2M06S</diferencia>
+        </ciclista>
+    </clasificacion_general>
+
+    <clasificacion_equipos>
+        <equipo>
+            <posicion>1</posicion>
+            <nombre>Decathlon CMA CGM Team</nombre>
+            <tiempo>PT121H56M03S</tiempo>
+        </equipo>
+
+        <equipo>
+            <posicion>2</posicion>
+            <nombre>Bahrain Victorious</nombre>
+            <tiempo>PT123H02M14S</tiempo>
+            <diferencia>PT1H06M11S</diferencia>
+        </equipo>
+
+        <equipo>
+            <posicion>3</posicion>
+            <nombre>Netcompany INEOS Cycling Team</nombre>
+            <tiempo>PT123H02M34S</tiempo>
+            <diferencia>PT1H06M31S</diferencia>
+        </equipo>
+    </clasificacion_equipos>
+</etapa>

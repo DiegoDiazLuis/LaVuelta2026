@@ -1,0 +1,134 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Diego Díaz Luis  */
+/*  Correo electrónico (uniovi): UO305960@uniovi.es */
+/*  Grupo de laboratorio: L5             */
+/* ***************************************/
+
+/*
+Gama cromática y Códigos Hexadecimales:
+- Color principal (Morado oscuro): #4A148C
+- Color secundario (Gris oscuro): #37474F
+- Color negro: #000000
+- Color blanco: #FFFFFF
+
+Estudio de contraste:
+- Principal (#4A148C) vs Blanco (#FFFFFF): Ratio 11.86:1 (Cumple AAA)
+- Secundario (#37474F) vs Blanco (#FFFFFF): Ratio 9.64:1 (Cumple AAA)
+- Principal (#4A148C) vs Negro (#000000): Ratio 1.76:1
+- Secundario (#37474F) vs Negro (#000000): Ratio 2.17:1
+- Principal (#4A148C) vs Secundario (#37474F): Ratio 1.22:1
+*/
+
+
+
+
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #4A148C;
+    --color-secundario: #37474F;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 001*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 001*/
+header {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Especificidad: 001*/
+footer {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Especificidad: 002, 002*/
+header a, footer a {
+    color: var(--color-blanco); /*ADVERTENCIA: Fondo de header y footer (--color-principal) con enlaces blancos. Contraste AAA de 11,86:1. */
+    text-decoration: none;
+}
+
+/* Especificidad: 001*/
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-principal); /*ADVERTENCIA: En el contenido, el fondo de body es --color-blanco. En header, el enlace del h1 es blanco sobre --color-principal. Contraste AAA de 11,86:1 en ambos casos. */
+    
+}
+
+/* Especificidad: 012*/
+header a:hover, footer a:hover {
+    text-decoration: underline;
+}
+
+/* Especificidad: 012 */
+nav a[aria-current="page"] {
+    font-weight: bold;
+    color: var(--color-secundario);
+    background-color: var(--color-blanco);
+    padding: 2px 5px;
+}
+
+/* MIGAS DE PAN */
+
+/* Especificidad: 012 */
+nav[aria-label="migas"] > ol {
+    list-style: none;
+    font-size: 0.8em;
+}
+
+/* Especificidad: 013 */
+nav[aria-label="migas"] > ol > li {
+    display: inline;
+}
+
+/* Especificidad: 023 */
+nav[aria-label="migas"] > ol > li:last-child {
+    font-weight: bold;
+}
+
+/*ESTILO DATOS CICLISTA*/
+
+/* Especificidad: 014*/
+section:has(picture) ul li:first-child {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Especificidad: 014*/
+section:has(picture) ul li:nth-child(3) {
+    font-size: 1.5em;
+}
+
+/* Especificidad: 014*/
+section:has(picture) ul li:nth-child(4) {
+    font-weight: bold;
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+    border: none;
+}
+
+/* Especificidad: 001 */
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Especificidad: 002, 002 */
+table th, table td {
+    padding: 0.3em;
+    text-align: left;
+}

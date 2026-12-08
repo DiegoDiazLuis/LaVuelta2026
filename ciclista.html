@@ -1,0 +1,174 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+    <link rel="icon" href="multimedia/favicon.ico" />
+    <meta name="author" content="Diego Díaz Luis" />
+    <meta name="description" content="Documento ciclista.html del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ciclista.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal">Inicio</a>
+            <a href="ciclista.html" title="Información personal y resultados del ciclista" aria-current="page">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Detalles y recorrido de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión del tiempo para la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Tablas de clasificaciones generales">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre las secciones del sitio web">Ayuda</a>
+        </nav>
+    </header>
+
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png"
+                     alt="icono lupa"
+                     width="16"
+                     height="16" />
+            </label>
+
+            <input type="search"
+                   id="busqueda"
+                   aria-label="Buscar"
+                   placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Acceder a la administración">
+            <img src="multimedia/admin.png"
+                 alt="icono admin"
+                 width="16"
+                 height="16" />
+            Admin
+        </a>
+    </div>
+
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    <main>
+
+        <h2>Jesús Herrada</h2>
+
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Jesús Herrada López</li>
+                <li>26 de julio de 1990</li>
+                <li>España</li>
+                <li>BURGOS-BURPELLET-BH</li>
+                <li>Dorsal: 191</li>
+            </ul>
+            <picture>
+                <source media="(max-width: 768px)"
+                        srcset="multimedia/herrada-mobile.png"
+                        width="200" height="303" />
+                <source media="(max-width: 1024px)"
+                        srcset="multimedia/herrada-tablet.png"
+                        width="300" height="454" />
+                <img src="multimedia/herrada.png"
+                     alt="Fotografía del ciclista Jesús Herrada"
+                     width="400" height="606" />
+            </picture>
+        </section>
+
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>BURGOS-BURPELLET-BH</li>
+                <li>Cofidis</li>
+                <li>Movistar Team</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/bbh/burgos-bh">BURGOS-BURPELLET-BH</a> en la Vuelta Ciclista a España 2026.</p>
+        
+            <video controls poster="multimedia/poster-equipo.jpg">
+                <source src="multimedia/video-equipo.webm" type="video/webm" />
+                <source src="multimedia/video-equipo.mp4" type="video/mp4" />
+                Su navegador no soporta el elemento video
+            </video>
+
+            <audio controls>
+                <source src="multimedia/audio-equipo.mp3" type="audio/mpeg" />
+                <source src="multimedia/audio-equipo.wav" type="audio/wav" />
+                Su navegador no soporta el elemento audio
+            </audio>
+        </section>
+
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <caption>Resultados destacados de Jesús Herrada en la temporada 2025</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" id="col-dato">Dato</th>
+                        <th scope="col" id="col-resultado">Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row" id="row-carreras">Carreras disputadas</th>
+                        <td headers="col-resultado row-carreras">28</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="row-dias">Días de competición</th>
+                        <td headers="col-resultado row-dias">79</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="row-victorias">Victorias de etapa</th>
+                        <td headers="col-resultado row-victorias">0</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="row-podios">Podios conseguidos</th>
+                        <td headers="col-resultado row-podios">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="row-top10">Resultados entre los diez primeros</th>
+                        <td headers="col-resultado row-top10">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="row-castilla-leon">Puesto Vuelta Castilla y León</th>
+                        <td headers="col-resultado row-castilla-leon">2.º</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Diego Díaz Luis</p>
+        <address>
+            <a href="mailto:UO305960@uniovi.es">UO305960@uniovi.es</a>
+        </address>
+    </footer>
+
+</body>
+</html>

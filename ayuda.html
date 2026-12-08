@@ -1,0 +1,284 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+    <link rel="icon" href="multimedia/favicon.ico" />
+    <meta name="author" content="Diego Díaz Luis" />
+    <meta name="description" content="Documento ayuda.html del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <!--a href="ayuda.html" aria-current="page">Ayuda</a-->
+        <nav>
+            <a href="index.html" title="Página principal">Inicio</a>
+            <a href="ciclista.html" title="Información personal y resultados del ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Detalles y recorrido de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión del tiempo para la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Tablas de clasificaciones generales">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre las secciones del sitio web" aria-current="page">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png"
+                     alt="icono lupa"
+                     width="16"
+                     height="16" />
+            </label>
+
+            <input type="search"
+                   id="busqueda"
+                   aria-label="Buscar"
+                   placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Acceder a la administración">
+            <img src="multimedia/admin.png"
+                 alt="icono admin"
+                 width="16"
+                 height="16" />
+            Admin
+        </a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+
+    <main>
+
+        <h2>Ayuda</h2>
+
+        <section>
+            <h3>Inicio</h3>
+
+            <p>
+                Esta es la página principal del proyecto LaVuelta2026.
+                Desde ella se puede acceder a las diferentes secciones
+                de la web mediante el menú de navegación, consultar
+                información relacionada con la Vuelta Ciclista a España
+                2026 y acceder a los contenidos principales del proyecto.
+            </p>
+
+            <p>
+                También incluye un carrusel de fotografías relacionadas
+                con La Vuelta 2026. Las imágenes se obtienen del servicio
+                Flickr mediante jQuery y se muestran automáticamente,
+                cambiando cada tres segundos.
+            </p>
+
+            <p>
+                Debajo del carrusel se muestra una sección de noticias
+                relacionadas con La Vuelta 2026 y el equipo asignado.
+                Esta información se obtiene del servicio TheNewsAPI
+                mediante la función fetch() y se representa mostrando
+                el titular, la entradilla y un enlace a la noticia completa.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+
+            <p>
+                Esta página contiene información sobre el ciclista
+                Jesús Herrada. Se muestran sus datos personales,
+                información sobre los equipos en los que ha competido
+                y contenido multimedia relacionado con su trayectoria
+                deportiva. También incluye una tabla con información
+                de su temporada 2025.
+            </p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+
+            <p>
+                Esta página muestra la información del equipo
+                Burgos Burpellet BH, al que pertenece el ciclista
+                seleccionado. Mediante la clase Equipo, definida
+                en el archivo equipo.js, se generan dinámicamente
+                sus datos básicos: nombre, código UCI, país,
+                director, categoría y enlace a su ficha oficial
+                en La Vuelta.
+            </p>
+
+            <p>
+                También se muestra la alineación de corredores
+                participantes en la Vuelta Ciclista a España 2026.
+                Esta información se obtiene del archivo lavuelta.json,
+                que se lee mediante la función fetch(). Los corredores
+                se representan mediante objetos de la clase Ciclista
+                y se muestran ordenados según su dorsal.
+            </p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+
+            <p>
+                Esta página está dedicada a la etapa 12 de la Vuelta
+                Ciclista a España 2026, que se desarrolla entre Vera
+                y Calar Alto. Permite cargar el archivo etapaEsquema.xml
+                desde el equipo local del usuario mediante la API File.
+            </p>
+
+            <p>
+                Una vez seleccionado el archivo, se muestra
+                dinámicamente el título de la etapa, sus datos generales,
+                las referencias bibliográficas y las clasificaciones
+                de la etapa, de la general y de equipos.
+            </p>
+
+            <p>
+                También se representan los recursos multimedia de la
+                etapa, incluyendo fotografías, vídeos y sonidos,
+                así como el perfil altimétrico generado en formato SVG.
+            </p>
+
+            <p>
+                Debajo de la altimetría se incluye un mapa dinámico
+                que representa el recorrido de la etapa. El mapa utiliza
+                Leaflet y OpenStreetMap y obtiene los puntos del recorrido
+                mediante la lectura del archivo etapa.kml utilizando
+                la función fetch(). En él se muestra la ruta y un marcador
+                que identifica el lugar de salida.
+            </p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+
+            <p>
+                Esta página muestra información sobre la ciudad
+                de salida de la etapa, Vera (España). Mediante
+                la clase Ciudad, definida en el archivo ciudad.js,
+                se generan dinámicamente sus datos: nombre,
+                país, gentilicio, población y coordenadas
+                geográficas.
+            </p>
+
+            <p>
+                También muestra la información meteorológica
+                actual de Vera, obtenida mediante una petición
+                AJAX con jQuery al servicio OpenWeatherMap.
+                La respuesta se recibe en formato XML y se
+                procesa para mostrar la temperatura, sensación
+                térmica, humedad, presión atmosférica,
+                velocidad y dirección del viento, y las horas
+                de salida y puesta del sol.
+            </p>
+
+            <p>
+                Además, se muestra un icono que representa
+                las condiciones meteorológicas actuales.
+            </p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+
+            <p>
+                Esta página permite consultar las clasificaciones
+                de la Vuelta Ciclista a España 2026 hasta la última
+                etapa registrada en la base de datos. En el encabezado
+                se muestra el número de la etapa, el lugar de salida,
+                el lugar de llegada y la fecha.
+            </p>
+
+            <p>
+                La información se organiza en tres apartados.
+                El primero muestra la clasificación individual de
+                la etapa, indicando la posición, el dorsal, el nombre
+                del ciclista, su nacionalidad, su equipo y el tiempo
+                empleado.
+            </p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+
+            <p>
+                Esta página contiene un formulario interactivo
+                sobre la etapa 12 de La Vuelta 2026. Mediante
+                la clase Formulario, definida en el archivo
+                formulario.js, se recogen y analizan las respuestas
+                del usuario.
+            </p>
+
+            <p>
+                El programa comprueba las respuestas correctas,
+                calcula la puntuación obtenida y muestra un mensaje
+                personalizado con el nombre del usuario, los puntos
+                conseguidos, la dureza asignada y la descripción
+                de la etapa.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ayuda</h3>
+
+            <p>
+                Este documento tiene como objetivo proporcionar
+                asistencia e información sobre el funcionamiento
+                y el contenido de las distintas secciones del
+                proyecto LaVuelta2026 para facilitar su utilización.
+            </p>
+
+            <p>
+                El proyecto dispone de un menú de navegación
+                adaptable a dispositivos móviles. En estos
+                dispositivos, el menú permanece oculto inicialmente
+                y se puede mostrar u ocultar pulsando el botón
+                situado en la cabecera. La apertura y el cierre
+                se gestionan mediante la clase Menu, definida
+                en el archivo menu.js.
+            </p>
+
+            <p>
+                También incorpora un buscador que permite localizar
+                palabras o expresiones dentro de la página actual.
+                Para realizar una búsqueda se debe introducir
+                el texto deseado y pulsar sobre el icono de la lupa
+                o la tecla Enter. Las coincidencias se resaltan
+                mediante el elemento mark de HTML, ignorando
+                las diferencias entre mayúsculas y minúsculas.
+                Al realizar una nueva búsqueda se eliminan
+                los resaltados anteriores.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Diego Díaz Luis</p>
+        <address>
+            <a href="mailto:UO305960@uniovi.es">UO305960@uniovi.es</a>
+        </address>
+    </footer>
+
+</body>
+</html>

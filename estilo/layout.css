@@ -1,0 +1,277 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos:  Diego Díaz Luis */
+/*  Correo electrónico (uniovi): UO305960@uniovi.es        */
+/*  Grupo de laboratorio:  L5            */
+/* ***************************************/
+
+
+
+/*FLEXBOX*/
+
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 003 */
+section:has(picture) h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 003 */
+section:has(picture) ul {
+    order: 2;
+    list-style: none;
+}
+
+
+/* Especificidad: 002*/
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* Especificidad: 100 */
+#alineacion {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 101 */
+#alineacion > h3 {
+    grid-column: 1 / -1;
+}
+
+/* Especificidad: 101 */
+#alineacion > article {
+    text-align: center;
+}
+
+/* Especificidad: 003 */
+section:has(picture) picture {
+    order: 1;
+}
+
+/* Especificidad: 001 */
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+}
+
+/* Especificidad: 001 */
+search {
+    border: 1px solid;
+}
+
+
+/* Especificidad: 001 */
+header {
+    grid-area: cabecera;
+}
+
+
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+    min-width: 0;
+}
+
+/* Especificidad: 002, 011 */
+figure img,
+img[src="xml/altimetria.svg"] {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Especificidad: 001 */
+footer {
+    grid-area: pie;
+}
+
+/* Especificidad: 001 */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* Especificidad: 001 */
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 0;
+}
+
+
+/*Para el menú*/
+
+/* Especificidad: 002*/
+header > button {
+    display: none;
+}
+
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    justify-self: end;
+}
+
+/* Menú y alineación hasta 1024px */
+@media (max-width: 1024px) {
+
+    /* Especificidad: 001, 002 */
+    header, div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de display con valor original none para mostrar el botón del menú. */
+        margin-bottom: 1em;
+    }
+
+    /* Especificidad: 002 */
+    header nav {
+        display: none;
+    }
+
+    /* Especificidad: 012 */
+    header nav.abierto {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1em;
+        width: 100%;
+    }
+
+    /* Especificidad: 100 */
+    #alineacion {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de grid-template-columns con valor original repeat(4, 1fr) para mostrar dos columnas. */
+
+    }
+
+    /* Especificidad: 011 */
+    nav[aria-label="migas"] {
+        display: none;
+    }
+
+    /* Especificidad: 002 */
+    div:has(search) {
+        justify-self: center; /*ADVERTENCIA: redefinición de la propiedad con valor original end */
+        align-items: center;
+    }
+}
+
+/* Móvil */
+@media (max-width: 768px) {
+
+    /* Especificidad: 100 */
+    #alineacion {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de grid-template-columns con valor original repeat(4, 1fr). Hasta 768px se pasa de dos columnas a una. */
+    }      
+
+    /* Especificidad: 003*/
+    article h2 + img {
+        width: 100%;
+        max-width: 640px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    /* Especificidad: 102*/
+    main > div#mapaEtapa {
+        height: 350px; /*ADVERTENCIA: redefinición de la propiedad height con valor original 450px */
+    }
+
+    /* Especificidad: 003 */
+    main > section > pre {
+        font-size: 0.75rem;
+    }
+}
+
+/* Especificidad: 001*/
+form {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Especificidad: 001 */
+fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Especificidad: 002 */
+fieldset > fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Especificidad: 002 */
+fieldset > button {
+    align-self: center;
+    width: max-content;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+/* Especificidad: 011 */
+nav[aria-label="migas"] {
+    grid-area: migas;
+}
+
+/* Especificidad: 100 */
+#mapaEtapa {
+    width: 100%;
+    max-width: 100%;
+    height: 450px;
+}
+
+
+/* Especificidad: 001 */
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Especificidad: 003 */
+main > section > pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/*CARRUSEL*/
+
+/* Especificidad: 004 */
+main > article:has(h2 + img) {
+    text-align: center;
+}

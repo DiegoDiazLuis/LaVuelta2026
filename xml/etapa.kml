@@ -1,0 +1,388 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Style id="rojo">
+      <IconStyle>
+        <color>ff0000ff</color>
+      </IconStyle>
+    </Style>
+    <Style id="verde">
+      <IconStyle>
+        <color>ff00ff00</color>
+      </IconStyle>
+    </Style>
+    <Style id="azul">
+      <IconStyle>
+        <color>ffff0000</color>
+      </IconStyle>
+    </Style>
+    <Style id="amarillo">
+      <IconStyle>
+        <color>ff00ffff</color>
+      </IconStyle>
+    </Style>
+    <Placemark>
+      <name>Salida: Vera</name>
+      <description>Punto de salida</description>
+      <styleUrl>#rojo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-1.891780,37.257570,117</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 2.07</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-1.913840,37.261670,138</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 5.14</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-1.929970,37.283160,160</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto: Alto del Cabecico</name>
+      <description>Puerto de montaña</description>
+      <styleUrl>#verde</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.033360,37.289380,469</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 20.78</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.055420,37.321380,384</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 24.22</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.038300,37.342260,252</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 26.84</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.058910,37.354180,261</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 29.88</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.090140,37.351160,310</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 35.78</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.138760,37.381220,406</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 38.02</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.145980,37.367500,366</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 40.64</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.134630,37.348780,338</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 44.20</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.169440,37.345310,362</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 46.89</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.160620,37.328350,468</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 51.39</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.186300,37.303390,466</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 55.24</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.187330,37.273370,552</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto: Alto de Cóbdar</name>
+      <description>Puerto de montaña</description>
+      <styleUrl>#verde</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.201580,37.268610,666</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 59.79</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.209620,37.253740,637</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 61.84</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.230360,37.251440,691</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 71.92</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.280250,37.288820,894</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 73.43</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.291060,37.284650,982</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 76.79</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.303970,37.264300,1165</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 84.46</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.297710,37.216950,1144</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto: Collado García</name>
+      <description>Puerto de montaña</description>
+      <styleUrl>#verde</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.284670,37.210720,1239</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 88.57</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.291730,37.196030,1117</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 91.22</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.278610,37.178190,943</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 97.84</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.335430,37.144780,617</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 107.21</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.384840,37.071330,464</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 116.15</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.425810,37.139550,683</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sprint: Velefique</name>
+      <description>Sprint intermedio</description>
+      <styleUrl>#azul</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.404620,37.193930,951</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 131.63</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.418360,37.214460,1561</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto: Alto de Velefique</name>
+      <description>Puerto de montaña</description>
+      <styleUrl>#verde</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.411800,37.226300,1791</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 147.30</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.447450,37.266600,1282</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 149.26</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.457690,37.259010,1193</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 154.75</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.495480,37.269160,1687</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 156.91</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.510830,37.259990,1822</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <description>Punto de ruta, km 163.34</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.516780,37.213320,1973</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto: Calar Alto</name>
+      <description>Puerto de montaña</description>
+      <styleUrl>#verde</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.546710,37.221990,2151</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta: Calar Alto</name>
+      <description>Punto de llegada</description>
+      <styleUrl>#rojo</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-2.546710,37.221990,2151</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ruta Etapa 12</name>
+      <Style>
+        <LineStyle>
+          <color>ff0000ff</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-1.891780,37.257570,117
+-1.913840,37.261670,138
+-1.929970,37.283160,160
+-2.033360,37.289380,469
+-2.055420,37.321380,384
+-2.038300,37.342260,252
+-2.058910,37.354180,261
+-2.090140,37.351160,310
+-2.138760,37.381220,406
+-2.145980,37.367500,366
+-2.134630,37.348780,338
+-2.169440,37.345310,362
+-2.160620,37.328350,468
+-2.186300,37.303390,466
+-2.187330,37.273370,552
+-2.201580,37.268610,666
+-2.209620,37.253740,637
+-2.230360,37.251440,691
+-2.280250,37.288820,894
+-2.291060,37.284650,982
+-2.303970,37.264300,1165
+-2.297710,37.216950,1144
+-2.284670,37.210720,1239
+-2.291730,37.196030,1117
+-2.278610,37.178190,943
+-2.335430,37.144780,617
+-2.384840,37.071330,464
+-2.425810,37.139550,683
+-2.404620,37.193930,951
+-2.418360,37.214460,1561
+-2.411800,37.226300,1791
+-2.447450,37.266600,1282
+-2.457690,37.259010,1193
+-2.495480,37.269160,1687
+-2.510830,37.259990,1822
+-2.516780,37.213320,1973
+-2.546710,37.221990,2151</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
