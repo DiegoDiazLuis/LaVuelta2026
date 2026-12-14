@@ -156,6 +156,10 @@ div:has(search) {
     header > button {
         display: block; /*ADVERTENCIA: redefinición de display con valor original none para mostrar el botón del menú. */
         margin-bottom: 1em;
+        padding: 12px 24px;
+        min-height: 44px;
+        min-width: 44px;
+        box-sizing: border-box;
     }
 
     /* Especificidad: 002 */
@@ -245,6 +249,9 @@ fieldset > button {
     width: max-content;
     padding: 10px 20px;
     margin-top: 10px;
+    /*Cambios tras las pruebas de usabilidad*/
+    min-height: 44px;
+    box-sizing: border-box;
 }
 
 /* Especificidad: 011 */
@@ -269,7 +276,7 @@ textarea {
 /* Especificidad: 003 */
 main > section > pre {
     max-width: 100%;
-    overflow-x: auto;
+    overflow-x: auto; /*mirar si moverlo solo para moviles?*/
 }
 
 /*CARRUSEL*/
@@ -277,4 +284,15 @@ main > section > pre {
 /* Especificidad: 004 */
 main > article:has(h2 + img) {
     text-align: center;
+}
+
+/* Cambios tras las pruebas de usabilidad*/
+/* Especificidad: 002 */
+search input {
+    width: 22rem;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0.5em;
+    box-sizing: border-box;
 }
