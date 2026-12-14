@@ -41,6 +41,9 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: var(--color-blanco);
     color: var(--color-negro);
+    /*Cambios tras las pruebas de usabilidad*/
+    font-size: 1.1rem;
+    line-height: 1.5;
 }
 
 /* Especificidad: 001*/
@@ -131,4 +134,20 @@ video {
 table th, table td {
     padding: 0.3em;
     text-align: left;
+}
+
+/* Cambios tras las pruebas de usabilidad*/
+/* Especificidad: 002 */
+fieldset > button {
+    font-size: 1rem;
+}
+
+/* Especificidad: 002 */
+search input {
+    font-size: 1rem;
+}
+
+/* Especificidad: 002 */
+header > button {
+    font-size: 1.2rem;
 }
