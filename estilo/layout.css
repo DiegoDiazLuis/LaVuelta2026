@@ -95,6 +95,7 @@ header {
 main {
     grid-area: contenido;
     min-width: 0;
+    padding: 0 1rem;
 }
 
 /* Especificidad: 002, 011 */
@@ -139,6 +140,8 @@ div:has(search) {
     grid-area: herramientas;
     display: flex;
     justify-self: end;
+    padding: 0.5em 1em;
+    gap: 1em;
 }
 
 /* Menú y alineación hasta 1024px */
@@ -219,7 +222,7 @@ div:has(search) {
 form {
     width: 100%;
     max-width: 600px;
-    margin: 0 auto;
+    margin: 0;
 }
 
 /* Especificidad: 001 */
