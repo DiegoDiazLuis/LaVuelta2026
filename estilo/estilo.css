@@ -88,7 +88,7 @@ nav a[aria-current="page"] {
 /* Especificidad: 012 */
 nav[aria-label="migas"] > ol {
     list-style: none;
-    font-size: 1em;
+    font-size: 1em; /*Tras la prueba de usabilidad paso de 0.8em a 1em*/
 }
 
 /* Especificidad: 013 */
@@ -149,5 +149,6 @@ search input {
 
 /* Especificidad: 002 */
 header > button {
-    font-size: 2rem;
+    font-size: 1.5rem;
+    line-height: 1;
 }
