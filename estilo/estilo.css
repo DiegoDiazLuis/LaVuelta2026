@@ -88,7 +88,7 @@ nav a[aria-current="page"] {
 /* Especificidad: 012 */
 nav[aria-label="migas"] > ol {
     list-style: none;
-    font-size: 1.5em;
+    font-size: 1em;
 }
 
 /* Especificidad: 013 */
