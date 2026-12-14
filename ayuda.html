@@ -86,17 +86,12 @@
 
             <p>
                 También incluye un carrusel de fotografías relacionadas
-                con La Vuelta 2026. Las imágenes se obtienen del servicio
-                Flickr mediante jQuery y se muestran automáticamente,
-                cambiando cada tres segundos.
+                con La Vuelta 2026.
             </p>
 
             <p>
                 Debajo del carrusel se muestra una sección de noticias
                 relacionadas con La Vuelta 2026 y el equipo asignado.
-                Esta información se obtiene del servicio TheNewsAPI
-                mediante la función fetch() y se representa mostrando
-                el titular, la entradilla y un enlace a la noticia completa.
             </p>
         </section>
 
@@ -129,10 +124,6 @@
             <p>
                 También se muestra la alineación de corredores
                 participantes en la Vuelta Ciclista a España 2026.
-                Esta información se obtiene del archivo lavuelta.json,
-                que se lee mediante la función fetch(). Los corredores
-                se representan mediante objetos de la clase Ciclista
-                y se muestran ordenados según su dorsal.
             </p>
         </section>
 
@@ -142,8 +133,7 @@
             <p>
                 Esta página está dedicada a la etapa 12 de la Vuelta
                 Ciclista a España 2026, que se desarrolla entre Vera
-                y Calar Alto. Permite cargar el archivo etapaEsquema.xml
-                desde el equipo local del usuario mediante la API File.
+                y Calar Alto.
             </p>
 
             <p>
@@ -156,17 +146,9 @@
             <p>
                 También se representan los recursos multimedia de la
                 etapa, incluyendo fotografías, vídeos y sonidos,
-                así como el perfil altimétrico generado en formato SVG.
+                así como el perfil altimétrico y un mapa dinámico.
             </p>
 
-            <p>
-                Debajo de la altimetría se incluye un mapa dinámico
-                que representa el recorrido de la etapa. El mapa utiliza
-                Leaflet y OpenStreetMap y obtiene los puntos del recorrido
-                mediante la lectura del archivo etapa.kml utilizando
-                la función fetch(). En él se muestra la ruta y un marcador
-                que identifica el lugar de salida.
-            </p>
         </section>
 
         <section>
@@ -174,28 +156,19 @@
 
             <p>
                 Esta página muestra información sobre la ciudad
-                de salida de la etapa, Vera (España). Mediante
-                la clase Ciudad, definida en el archivo ciudad.js,
-                se generan dinámicamente sus datos: nombre,
-                país, gentilicio, población y coordenadas
+                de salida de la etapa, Vera (España). Se muestran datos 
+                como: nombre, país, gentilicio, población y coordenadas
                 geográficas.
             </p>
 
             <p>
                 También muestra la información meteorológica
-                actual de Vera, obtenida mediante una petición
-                AJAX con jQuery al servicio OpenWeatherMap.
-                La respuesta se recibe en formato XML y se
-                procesa para mostrar la temperatura, sensación
+                actual de Vera, mostrando la temperatura, sensación
                 térmica, humedad, presión atmosférica,
                 velocidad y dirección del viento, y las horas
                 de salida y puesta del sol.
             </p>
 
-            <p>
-                Además, se muestra un icono que representa
-                las condiciones meteorológicas actuales.
-            </p>
         </section>
 
         <section>
@@ -215,6 +188,10 @@
                 la etapa, indicando la posición, el dorsal, el nombre
                 del ciclista, su nacionalidad, su equipo y el tiempo
                 empleado.
+                El segundo muestra la clasificación individual general tras
+                la etapa mostrando los mismos datos que el apartado anterior.
+                El tercero muestra la clasificación general de los equipos tras
+                la etapa, mostrando la posición, UCI, nombre del equipo y tiempo.
             </p>
         </section>
 
@@ -223,9 +200,8 @@
 
             <p>
                 Esta página contiene un formulario interactivo
-                sobre la etapa 12 de La Vuelta 2026. Mediante
-                la clase Formulario, definida en el archivo
-                formulario.js, se recogen y analizan las respuestas
+                sobre la etapa 12 de La Vuelta 2026. Al finalizar el 
+                formulario, se recogen y analizan las respuestas
                 del usuario.
             </p>
 
@@ -253,9 +229,7 @@
                 adaptable a dispositivos móviles. En estos
                 dispositivos, el menú permanece oculto inicialmente
                 y se puede mostrar u ocultar pulsando el botón
-                situado en la cabecera. La apertura y el cierre
-                se gestionan mediante la clase Menu, definida
-                en el archivo menu.js.
+                situado en la cabecera.
             </p>
 
             <p>
@@ -263,11 +237,7 @@
                 palabras o expresiones dentro de la página actual.
                 Para realizar una búsqueda se debe introducir
                 el texto deseado y pulsar sobre el icono de la lupa
-                o la tecla Enter. Las coincidencias se resaltan
-                mediante el elemento mark de HTML, ignorando
-                las diferencias entre mayúsculas y minúsculas.
-                Al realizar una nueva búsqueda se eliminan
-                los resaltados anteriores.
+                o la tecla Enter. Las coincidencias se resaltarán.
             </p>
         </section>
 
