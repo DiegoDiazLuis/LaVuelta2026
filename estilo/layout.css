@@ -79,11 +79,6 @@ body {
         "pie";
 }
 
-/* Especificidad: 001 */
-search {
-    border: 1px solid;
-}
-
 
 /* Especificidad: 001 */
 header {
@@ -155,10 +150,11 @@ div:has(search) {
     /* Especificidad: 002 */
     header > button {
         display: block; /*ADVERTENCIA: redefinición de display con valor original none para mostrar el botón del menú. */
-        margin-bottom: 1em;
-        padding: 12px 24px;
+        margin-bottom: 0.5em;
+        padding: 4px 10px;
         min-height: 44px;
         min-width: 44px;
+        box-sizing: border-box;
     }
 
     /* Especificidad: 002 */
@@ -288,10 +284,27 @@ main > article:has(h2 + img) {
 /* Cambios tras las pruebas de usabilidad*/
 /* Especificidad: 002 */
 search input {
-    width: 22rem;
+    width: 14rem;
     max-width: 100%;
     min-width: 0;
-    min-height: 44px;
-    padding: 0.5em;
+    min-height: 36px;
+    padding: 0.3em;
     box-sizing: border-box;
+}
+
+/* Especificidad: 001 */
+search {
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    max-width: 100%;
+    padding: 0 0.4em;
+    box-sizing: border-box;
+}
+
+/* Especificidad: 003 */
+search label img {
+    width: 18px;
+    height: 18px;
+    display: block;
 }
